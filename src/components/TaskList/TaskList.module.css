@@ -1,0 +1,64 @@
+.taskList {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    gap: 10px;
+}
+
+.taskItem {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    gap: 8px;
+}
+
+.inputCheck {
+    margin-right: 10px;
+}
+
+
+.textDone {
+    text-decoration: line-through;
+}
+
+.priority {
+    display: inline-block;
+    background-color: #6F42C1;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.editContainer {
+    display: flex;
+    gap: 5px;
+}
+
+.taskButton {
+    border-radius: 50%;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.editButton {
+    background-color: #ffc107;
+    color: black;
+}
+
+.deleteButton {
+    color: white;
+}
+
+.deleteButtonTaskDone {
+    background-color: #dc3545;
+}
+
+.deleteButtonTaskNotDone {
+    background-color: lightcoral;
+}

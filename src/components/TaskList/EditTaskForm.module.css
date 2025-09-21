@@ -1,0 +1,19 @@
+.input {
+    flex-grow: 1;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.inputNumber {
+    width: 50px;
+}
+
+.button {
+    border-radius: 50%;
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
